@@ -55,5 +55,5 @@ Run _1_data_preparation.Rmd_ first, followed by _2_computing_synchrony.Rmd_, _3_
 
 ## Contact
 
-Please direct any questions to Hannah E. Marshal (hannah.e.marshall@usc.edu) and Reuma Gadassi-Polack (reuma.gadassi@biu.ac.il).
+Please direct any questions to Hannah E. Marshall (hannah.e.marshall@usc.edu) and Reuma Gadassi-Polack (reuma.gadassi@biu.ac.il).
 
